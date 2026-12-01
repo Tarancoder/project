@@ -1,0 +1,501 @@
+Date,Day,Meal_Type,Dish_Name,Taste_Rating,Quantity_Rating,Freshness_Rating,Cleanliness_Rating,Overall_Rating
+01-01-2026,Thursday,Lunch,Veg Biryani,3,3,4,3,3
+02-01-2026,Friday,Breakfast,Chole Bhature,3,5,2,5,4
+03-01-2026,Saturday,Dinner,Roti Sabzi,4,4,2,5,4
+04-01-2026,Sunday,Breakfast,Poori Sabzi,2,3,5,4,4
+05-01-2026,Monday,Dinner,Aloo Gobhi,5,2,5,5,4
+06-01-2026,Tuesday,Lunch,Mix Veg,3,4,2,5,4
+07-01-2026,Wednesday,Breakfast,Poori Sabzi,2,5,2,3,3
+08-01-2026,Thursday,Lunch,Shahi Paneer,2,5,4,4,4
+09-01-2026,Friday,Lunch,Shahi Paneer,5,4,4,3,4
+10-01-2026,Saturday,Breakfast,Bread Omelette,2,4,3,4,3
+11-01-2026,Sunday,Breakfast,Aloo Paratha,2,5,4,4,4
+12-01-2026,Monday,Lunch,Chole Rice,4,2,4,5,4
+13-01-2026,Tuesday,Lunch,Paneer Butter Masala,2,4,3,5,4
+14-01-2026,Wednesday,Dinner,Dal Makhani,4,5,2,5,4
+15-01-2026,Thursday,Breakfast,Bread Omelette,3,4,3,4,4
+16-01-2026,Friday,Dinner,Dal Makhani,2,3,3,2,2
+17-01-2026,Saturday,Breakfast,Sandwich,2,2,4,5,3
+18-01-2026,Sunday,Dinner,Chole,4,3,5,2,4
+19-01-2026,Monday,Lunch,Dal Rice,4,3,3,2,3
+20-01-2026,Tuesday,Breakfast,Aloo Paratha,3,4,4,2,3
+21-01-2026,Wednesday,Dinner,Matar Paneer,2,2,4,3,3
+22-01-2026,Thursday,Dinner,Aloo Gobhi,5,4,5,4,4
+23-01-2026,Friday,Breakfast,Upma,5,4,2,3,4
+24-01-2026,Saturday,Lunch,Veg Biryani,2,2,4,3,3
+25-01-2026,Sunday,Lunch,Mix Veg,4,3,5,5,4
+26-01-2026,Monday,Lunch,Mix Veg,3,4,4,2,3
+27-01-2026,Tuesday,Dinner,Matar Paneer,4,2,3,3,3
+28-01-2026,Wednesday,Breakfast,Bread Omelette,2,4,3,2,3
+29-01-2026,Thursday,Breakfast,Aloo Paratha,4,5,5,5,5
+30-01-2026,Friday,Lunch,Rajma Rice,5,2,4,2,3
+31-01-2026,Saturday,Lunch,Chole Rice,2,4,2,4,3
+01-02-2026,Sunday,Lunch,Paneer Butter Masala,3,5,3,3,4
+02-02-2026,Monday,Lunch,Rajma Rice,5,3,5,4,4
+03-02-2026,Tuesday,Dinner,Roti Sabzi,4,3,2,5,4
+04-02-2026,Wednesday,Lunch,Kadhi Chawal,3,3,2,3,3
+05-02-2026,Thursday,Dinner,Paneer,2,5,4,4,4
+06-02-2026,Friday,Lunch,Dal Rice,2,5,2,2,3
+07-02-2026,Saturday,Breakfast,Upma,3,3,3,4,3
+08-02-2026,Sunday,Breakfast,Bread Omelette,2,5,5,5,4
+09-02-2026,Monday,Breakfast,Upma,4,5,2,3,4
+10-02-2026,Tuesday,Lunch,Shahi Paneer,5,5,4,3,4
+11-02-2026,Wednesday,Dinner,Paneer,5,5,2,3,4
+12-02-2026,Thursday,Lunch,Dal Rice,3,3,2,2,2
+13-02-2026,Friday,Dinner,Dal Makhani,3,4,5,5,4
+14-02-2026,Saturday,Lunch,Mix Veg,2,3,2,3,2
+15-02-2026,Sunday,Dinner,Dal Makhani,3,2,5,4,4
+16-02-2026,Monday,Lunch,Veg Biryani,5,5,4,4,4
+17-02-2026,Tuesday,Dinner,Dal Makhani,4,5,5,2,4
+18-02-2026,Wednesday,Lunch,Chole Rice,2,3,4,2,3
+19-02-2026,Thursday,Breakfast,Aloo Paratha,4,3,4,4,4
+20-02-2026,Friday,Dinner,Paneer,3,4,2,5,4
+21-02-2026,Saturday,Lunch,Chole Rice,3,3,3,2,3
+22-02-2026,Sunday,Dinner,Aloo Gobhi,4,2,5,3,4
+23-02-2026,Monday,Lunch,Chole Rice,4,4,3,3,4
+24-02-2026,Tuesday,Dinner,Dal Makhani,3,4,5,4,4
+25-02-2026,Wednesday,Breakfast,Poha,4,4,4,5,4
+26-02-2026,Thursday,Breakfast,Poori Sabzi,4,2,3,4,3
+27-02-2026,Friday,Lunch,Chole Rice,3,4,5,5,4
+28-02-2026,Saturday,Lunch,Mix Veg,5,5,2,2,4
+01-03-2026,Sunday,Breakfast,Sandwich,3,5,3,2,3
+02-03-2026,Monday,Lunch,Dal Rice,5,2,4,3,4
+03-03-2026,Tuesday,Lunch,Chole Rice,4,2,4,4,4
+04-03-2026,Wednesday,Lunch,Dal Rice,5,3,3,2,3
+05-03-2026,Thursday,Breakfast,Aloo Paratha,5,4,2,5,4
+06-03-2026,Friday,Dinner,Jeera Rice,5,3,5,3,4
+07-03-2026,Saturday,Breakfast,Upma,4,2,3,4,3
+08-03-2026,Sunday,Dinner,Roti Sabzi,4,5,5,3,4
+09-03-2026,Monday,Dinner,Roti Sabzi,5,4,2,3,4
+10-03-2026,Tuesday,Dinner,Jeera Rice,5,4,2,5,4
+11-03-2026,Wednesday,Dinner,Matar Paneer,2,5,5,3,4
+12-03-2026,Thursday,Breakfast,Upma,3,5,3,3,4
+13-03-2026,Friday,Dinner,Chole,3,5,3,3,4
+14-03-2026,Saturday,Breakfast,Poha,2,4,4,5,4
+15-03-2026,Sunday,Breakfast,Bread Omelette,2,5,5,3,4
+16-03-2026,Monday,Dinner,Aloo Gobhi,3,4,5,3,4
+17-03-2026,Tuesday,Lunch,Dal Rice,3,2,2,3,2
+18-03-2026,Wednesday,Lunch,Shahi Paneer,3,3,5,5,4
+19-03-2026,Thursday,Dinner,Jeera Rice,4,2,3,3,3
+20-03-2026,Friday,Lunch,Dal Rice,3,4,2,3,3
+21-03-2026,Saturday,Breakfast,Chole Bhature,4,3,3,3,3
+22-03-2026,Sunday,Dinner,Veg Pulao,3,3,5,2,3
+23-03-2026,Monday,Dinner,Dal Makhani,3,5,5,3,4
+24-03-2026,Tuesday,Lunch,Mix Veg,4,4,4,2,4
+25-03-2026,Wednesday,Dinner,Roti Sabzi,2,5,5,2,4
+26-03-2026,Thursday,Breakfast,Sandwich,4,5,4,3,4
+27-03-2026,Friday,Lunch,Dal Rice,2,3,5,2,3
+28-03-2026,Saturday,Dinner,Dal Makhani,3,2,4,5,4
+29-03-2026,Sunday,Breakfast,Sandwich,4,3,3,2,3
+30-03-2026,Monday,Dinner,Roti Sabzi,2,5,2,3,3
+31-03-2026,Tuesday,Breakfast,Upma,5,5,2,2,4
+01-04-2026,Wednesday,Dinner,Jeera Rice,5,2,3,2,3
+02-04-2026,Thursday,Breakfast,Chole Bhature,3,3,2,2,2
+03-04-2026,Friday,Breakfast,Sandwich,5,3,3,3,4
+04-04-2026,Saturday,Dinner,Veg Pulao,3,2,2,2,2
+05-04-2026,Sunday,Dinner,Jeera Rice,5,5,4,5,5
+06-04-2026,Monday,Lunch,Dal Rice,3,2,4,5,4
+07-04-2026,Tuesday,Lunch,Veg Biryani,3,3,4,3,3
+08-04-2026,Wednesday,Breakfast,Poori Sabzi,3,2,3,4,3
+09-04-2026,Thursday,Dinner,Paneer,3,3,5,5,4
+10-04-2026,Friday,Dinner,Jeera Rice,2,5,3,2,3
+11-04-2026,Saturday,Breakfast,Upma,4,4,5,2,4
+12-04-2026,Sunday,Lunch,Rajma Rice,4,3,5,3,4
+13-04-2026,Monday,Breakfast,Upma,5,4,3,5,4
+14-04-2026,Tuesday,Dinner,Chole,4,5,2,5,4
+15-04-2026,Wednesday,Lunch,Veg Biryani,3,2,2,2,2
+16-04-2026,Thursday,Dinner,Veg Pulao,3,4,2,5,4
+17-04-2026,Friday,Dinner,Chole,5,5,5,5,5
+18-04-2026,Saturday,Breakfast,Poori Sabzi,4,3,3,5,4
+19-04-2026,Sunday,Breakfast,Idli,5,5,3,4,4
+20-04-2026,Monday,Dinner,Chole,5,2,4,4,4
+21-04-2026,Tuesday,Breakfast,Poori Sabzi,4,3,4,4,4
+22-04-2026,Wednesday,Dinner,Veg Pulao,4,2,3,4,3
+23-04-2026,Thursday,Dinner,Dal Makhani,2,5,5,2,4
+24-04-2026,Friday,Breakfast,Upma,3,3,3,5,4
+25-04-2026,Saturday,Dinner,Veg Pulao,3,4,2,5,4
+26-04-2026,Sunday,Dinner,Paneer,2,5,4,5,4
+27-04-2026,Monday,Lunch,Rajma Rice,4,5,2,4,4
+28-04-2026,Tuesday,Lunch,Rajma Rice,4,3,3,2,3
+29-04-2026,Wednesday,Breakfast,Idli,2,4,4,2,3
+30-04-2026,Thursday,Breakfast,Sandwich,4,3,5,5,4
+01-05-2026,Friday,Dinner,Jeera Rice,3,3,4,3,3
+02-05-2026,Saturday,Breakfast,Poori Sabzi,3,4,4,2,3
+03-05-2026,Sunday,Dinner,Chole,2,5,5,4,4
+04-05-2026,Monday,Breakfast,Idli,3,2,3,5,3
+05-05-2026,Tuesday,Lunch,Rajma Rice,3,4,4,5,4
+06-05-2026,Wednesday,Lunch,Rajma Rice,2,3,5,5,4
+07-05-2026,Thursday,Lunch,Rajma Rice,5,2,3,4,4
+08-05-2026,Friday,Dinner,Dal Makhani,5,5,5,4,5
+09-05-2026,Saturday,Lunch,Paneer Butter Masala,4,5,4,5,4
+10-05-2026,Sunday,Lunch,Veg Biryani,5,5,5,4,5
+11-05-2026,Monday,Lunch,Shahi Paneer,5,5,4,2,4
+12-05-2026,Tuesday,Breakfast,Poha,4,2,3,3,3
+13-05-2026,Wednesday,Lunch,Shahi Paneer,4,4,2,5,4
+14-05-2026,Thursday,Lunch,Rajma Rice,2,5,5,2,4
+15-05-2026,Friday,Breakfast,Idli,4,4,2,2,3
+16-05-2026,Saturday,Lunch,Paneer Butter Masala,5,5,3,4,4
+17-05-2026,Sunday,Lunch,Rajma Rice,4,5,3,4,4
+18-05-2026,Monday,Dinner,Veg Pulao,5,4,3,5,4
+19-05-2026,Tuesday,Lunch,Rajma Rice,2,3,5,4,4
+20-05-2026,Wednesday,Dinner,Roti Sabzi,4,2,4,4,4
+21-05-2026,Thursday,Breakfast,Sandwich,2,4,2,5,3
+22-05-2026,Friday,Lunch,Paneer Butter Masala,4,5,5,4,4
+23-05-2026,Saturday,Breakfast,Poha,4,3,5,5,4
+24-05-2026,Sunday,Lunch,Shahi Paneer,5,3,5,3,4
+25-05-2026,Monday,Dinner,Veg Pulao,3,2,4,5,4
+26-05-2026,Tuesday,Breakfast,Idli,5,3,5,3,4
+27-05-2026,Wednesday,Dinner,Matar Paneer,4,5,3,2,4
+28-05-2026,Thursday,Dinner,Matar Paneer,4,4,3,2,3
+29-05-2026,Friday,Lunch,Paneer Butter Masala,3,4,4,3,4
+30-05-2026,Saturday,Breakfast,Aloo Paratha,2,5,4,2,3
+31-05-2026,Sunday,Dinner,Paneer,3,4,4,3,4
+01-06-2026,Monday,Lunch,Shahi Paneer,4,3,2,4,3
+02-06-2026,Tuesday,Lunch,Paneer Butter Masala,3,2,2,3,2
+03-06-2026,Wednesday,Lunch,Dal Rice,3,3,4,3,3
+04-06-2026,Thursday,Lunch,Kadhi Chawal,3,2,4,4,3
+05-06-2026,Friday,Dinner,Dal Makhani,2,3,5,5,4
+06-06-2026,Saturday,Lunch,Paneer Butter Masala,3,5,5,5,4
+07-06-2026,Sunday,Lunch,Dal Rice,3,3,3,5,4
+08-06-2026,Monday,Breakfast,Upma,5,4,3,5,4
+09-06-2026,Tuesday,Breakfast,Poha,5,4,3,2,4
+10-06-2026,Wednesday,Dinner,Paneer,5,2,3,2,3
+11-06-2026,Thursday,Lunch,Paneer Butter Masala,4,2,2,5,3
+12-06-2026,Friday,Lunch,Kadhi Chawal,3,2,2,5,3
+13-06-2026,Saturday,Lunch,Veg Biryani,5,2,5,3,4
+14-06-2026,Sunday,Breakfast,Bread Omelette,4,2,5,4,4
+15-06-2026,Monday,Lunch,Veg Biryani,4,2,3,4,3
+16-06-2026,Tuesday,Dinner,Paneer,3,4,5,5,4
+17-06-2026,Wednesday,Breakfast,Aloo Paratha,4,5,3,5,4
+18-06-2026,Thursday,Dinner,Chole,3,4,5,5,4
+19-06-2026,Friday,Breakfast,Idli,3,2,5,4,4
+20-06-2026,Saturday,Lunch,Kadhi Chawal,4,2,3,3,3
+21-06-2026,Sunday,Lunch,Chole Rice,2,2,4,2,2
+22-06-2026,Monday,Lunch,Rajma Rice,2,2,2,5,3
+23-06-2026,Tuesday,Breakfast,Idli,4,3,2,2,3
+24-06-2026,Wednesday,Dinner,Roti Sabzi,3,2,4,2,3
+25-06-2026,Thursday,Dinner,Jeera Rice,3,3,4,4,4
+26-06-2026,Friday,Dinner,Roti Sabzi,5,2,5,4,4
+27-06-2026,Saturday,Breakfast,Poha,3,4,3,3,3
+28-06-2026,Sunday,Breakfast,Upma,2,5,3,4,4
+29-06-2026,Monday,Lunch,Kadhi Chawal,5,3,4,2,4
+01-01-2026,Thursday,Lunch,Paneer Butter Masala,3,3,4,5,4
+02-01-2026,Friday,Dinner,Paneer,2,4,3,4,3
+03-01-2026,Saturday,Dinner,Paneer,4,4,2,4,4
+04-01-2026,Sunday,Breakfast,Bread Omelette,2,3,3,5,3
+05-01-2026,Monday,Dinner,Jeera Rice,5,3,3,4,4
+06-01-2026,Tuesday,Breakfast,Bread Omelette,4,3,3,4,4
+07-01-2026,Wednesday,Dinner,Dal Makhani,3,4,2,3,3
+08-01-2026,Thursday,Breakfast,Sandwich,3,4,2,2,3
+09-01-2026,Friday,Dinner,Chole,3,4,2,3,3
+10-01-2026,Saturday,Breakfast,Aloo Paratha,4,4,3,2,3
+11-01-2026,Sunday,Breakfast,Sandwich,3,2,2,3,2
+12-01-2026,Monday,Breakfast,Aloo Paratha,4,2,2,3,3
+13-01-2026,Tuesday,Dinner,Paneer,3,3,3,5,4
+14-01-2026,Wednesday,Dinner,Jeera Rice,2,5,4,5,4
+15-01-2026,Thursday,Dinner,Paneer,5,2,5,3,4
+16-01-2026,Friday,Breakfast,Sandwich,4,5,3,4,4
+17-01-2026,Saturday,Lunch,Dal Rice,5,2,4,3,4
+18-01-2026,Sunday,Breakfast,Bread Omelette,5,5,4,2,4
+19-01-2026,Monday,Breakfast,Chole Bhature,5,3,5,4,4
+20-01-2026,Tuesday,Dinner,Dal Makhani,5,5,3,4,4
+21-01-2026,Wednesday,Lunch,Kadhi Chawal,3,2,5,2,3
+22-01-2026,Thursday,Lunch,Rajma Rice,2,4,5,5,4
+23-01-2026,Friday,Breakfast,Upma,4,3,3,5,4
+24-01-2026,Saturday,Breakfast,Sandwich,5,3,5,4,4
+25-01-2026,Sunday,Dinner,Dal Makhani,4,2,2,4,3
+26-01-2026,Monday,Breakfast,Idli,2,2,4,5,3
+27-01-2026,Tuesday,Dinner,Matar Paneer,5,3,5,2,4
+28-01-2026,Wednesday,Dinner,Aloo Gobhi,4,5,2,2,3
+29-01-2026,Thursday,Lunch,Chole Rice,4,5,3,2,4
+30-01-2026,Friday,Breakfast,Aloo Paratha,5,4,2,3,4
+31-01-2026,Saturday,Lunch,Veg Biryani,3,3,3,2,3
+01-02-2026,Sunday,Dinner,Jeera Rice,5,5,4,3,4
+02-02-2026,Monday,Dinner,Chole,4,2,2,5,3
+03-02-2026,Tuesday,Lunch,Dal Rice,4,2,4,4,4
+04-02-2026,Wednesday,Lunch,Veg Biryani,3,2,2,2,2
+05-02-2026,Thursday,Breakfast,Sandwich,4,2,3,4,3
+06-02-2026,Friday,Dinner,Matar Paneer,2,2,2,5,3
+07-02-2026,Saturday,Lunch,Mix Veg,5,2,5,2,4
+08-02-2026,Sunday,Dinner,Paneer,2,2,2,2,2
+09-02-2026,Monday,Breakfast,Bread Omelette,5,5,5,2,4
+10-02-2026,Tuesday,Dinner,Paneer,2,2,3,2,2
+11-02-2026,Wednesday,Breakfast,Sandwich,4,2,5,2,3
+12-02-2026,Thursday,Breakfast,Bread Omelette,4,3,3,4,4
+13-02-2026,Friday,Dinner,Jeera Rice,5,5,4,4,4
+14-02-2026,Saturday,Lunch,Shahi Paneer,5,4,2,4,4
+15-02-2026,Sunday,Dinner,Aloo Gobhi,5,4,3,3,4
+16-02-2026,Monday,Lunch,Rajma Rice,2,3,4,5,4
+17-02-2026,Tuesday,Dinner,Roti Sabzi,2,3,3,2,2
+18-02-2026,Wednesday,Lunch,Paneer Butter Masala,2,4,3,2,3
+19-02-2026,Thursday,Breakfast,Sandwich,5,3,3,3,4
+20-02-2026,Friday,Dinner,Dal Makhani,5,3,2,4,4
+21-02-2026,Saturday,Breakfast,Poha,5,2,5,2,4
+22-02-2026,Sunday,Breakfast,Idli,5,5,3,3,4
+23-02-2026,Monday,Lunch,Mix Veg,4,5,3,2,4
+24-02-2026,Tuesday,Lunch,Rajma Rice,5,2,4,2,3
+25-02-2026,Wednesday,Lunch,Kadhi Chawal,2,4,4,5,4
+26-02-2026,Thursday,Dinner,Chole,5,2,2,3,3
+27-02-2026,Friday,Dinner,Jeera Rice,2,3,5,2,3
+28-02-2026,Saturday,Breakfast,Bread Omelette,5,2,2,5,4
+01-03-2026,Sunday,Breakfast,Upma,5,5,5,4,5
+02-03-2026,Monday,Lunch,Kadhi Chawal,5,2,4,4,4
+03-03-2026,Tuesday,Breakfast,Aloo Paratha,5,4,4,2,4
+04-03-2026,Wednesday,Breakfast,Chole Bhature,2,2,3,3,2
+05-03-2026,Thursday,Dinner,Dal Makhani,2,3,5,2,3
+06-03-2026,Friday,Dinner,Dal Makhani,5,4,2,4,4
+07-03-2026,Saturday,Lunch,Chole Rice,5,2,4,3,4
+08-03-2026,Sunday,Lunch,Shahi Paneer,4,4,5,4,4
+09-03-2026,Monday,Breakfast,Poha,3,2,4,4,3
+10-03-2026,Tuesday,Breakfast,Poori Sabzi,5,4,2,5,4
+11-03-2026,Wednesday,Lunch,Dal Rice,4,3,5,2,4
+12-03-2026,Thursday,Breakfast,Aloo Paratha,3,4,4,5,4
+13-03-2026,Friday,Breakfast,Sandwich,2,2,2,3,2
+14-03-2026,Saturday,Lunch,Veg Biryani,4,4,5,2,4
+15-03-2026,Sunday,Breakfast,Poori Sabzi,2,2,5,2,3
+16-03-2026,Monday,Dinner,Paneer,5,2,2,4,3
+17-03-2026,Tuesday,Lunch,Chole Rice,4,5,2,5,4
+18-03-2026,Wednesday,Dinner,Roti Sabzi,3,2,3,4,3
+19-03-2026,Thursday,Lunch,Veg Biryani,5,2,3,2,3
+20-03-2026,Friday,Breakfast,Idli,2,3,3,4,3
+21-03-2026,Saturday,Breakfast,Aloo Paratha,3,3,4,2,3
+22-03-2026,Sunday,Breakfast,Upma,3,4,2,2,3
+23-03-2026,Monday,Breakfast,Upma,3,4,3,5,4
+24-03-2026,Tuesday,Lunch,Veg Biryani,3,4,3,5,4
+25-03-2026,Wednesday,Dinner,Veg Pulao,2,5,4,5,4
+26-03-2026,Thursday,Breakfast,Aloo Paratha,5,2,4,3,4
+27-03-2026,Friday,Lunch,Chole Rice,2,3,2,5,3
+28-03-2026,Saturday,Dinner,Paneer,4,2,3,4,3
+29-03-2026,Sunday,Dinner,Veg Pulao,5,2,3,5,4
+30-03-2026,Monday,Breakfast,Idli,4,4,4,2,4
+31-03-2026,Tuesday,Dinner,Roti Sabzi,4,4,3,5,4
+01-04-2026,Wednesday,Breakfast,Poori Sabzi,2,5,2,3,3
+02-04-2026,Thursday,Dinner,Veg Pulao,5,5,2,3,4
+03-04-2026,Friday,Breakfast,Bread Omelette,4,5,3,4,4
+04-04-2026,Saturday,Lunch,Mix Veg,2,4,2,3,3
+05-04-2026,Sunday,Lunch,Shahi Paneer,5,2,3,5,4
+06-04-2026,Monday,Lunch,Dal Rice,2,4,2,4,3
+07-04-2026,Tuesday,Breakfast,Sandwich,4,3,5,2,4
+08-04-2026,Wednesday,Breakfast,Chole Bhature,2,3,3,3,3
+09-04-2026,Thursday,Lunch,Kadhi Chawal,4,5,5,3,4
+10-04-2026,Friday,Dinner,Veg Pulao,5,2,3,4,4
+11-04-2026,Saturday,Lunch,Veg Biryani,4,3,2,5,4
+12-04-2026,Sunday,Dinner,Veg Pulao,3,4,3,5,4
+13-04-2026,Monday,Lunch,Mix Veg,4,5,3,5,4
+14-04-2026,Tuesday,Lunch,Paneer Butter Masala,2,3,3,5,3
+15-04-2026,Wednesday,Breakfast,Sandwich,3,5,3,3,4
+16-04-2026,Thursday,Lunch,Shahi Paneer,4,5,3,4,4
+17-04-2026,Friday,Lunch,Dal Rice,3,2,3,4,3
+18-04-2026,Saturday,Dinner,Chole,3,5,4,5,4
+19-04-2026,Sunday,Lunch,Shahi Paneer,2,5,2,5,4
+20-04-2026,Monday,Lunch,Dal Rice,2,5,4,4,4
+21-04-2026,Tuesday,Breakfast,Poha,2,2,5,3,3
+22-04-2026,Wednesday,Dinner,Aloo Gobhi,4,4,2,3,3
+23-04-2026,Thursday,Breakfast,Upma,2,3,5,3,3
+24-04-2026,Friday,Dinner,Aloo Gobhi,2,4,4,3,3
+25-04-2026,Saturday,Lunch,Mix Veg,2,5,5,4,4
+26-04-2026,Sunday,Lunch,Kadhi Chawal,5,3,4,4,4
+27-04-2026,Monday,Breakfast,Sandwich,4,5,2,3,4
+28-04-2026,Tuesday,Breakfast,Chole Bhature,4,4,3,3,4
+29-04-2026,Wednesday,Dinner,Aloo Gobhi,4,4,3,2,3
+30-04-2026,Thursday,Lunch,Mix Veg,3,5,4,4,4
+01-05-2026,Friday,Breakfast,Chole Bhature,5,3,3,2,3
+02-05-2026,Saturday,Breakfast,Poha,2,5,4,2,3
+03-05-2026,Sunday,Dinner,Paneer,4,3,5,2,4
+04-05-2026,Monday,Lunch,Rajma Rice,2,5,4,2,3
+05-05-2026,Tuesday,Lunch,Paneer Butter Masala,2,5,5,4,4
+06-05-2026,Wednesday,Lunch,Mix Veg,2,3,3,5,3
+07-05-2026,Thursday,Dinner,Veg Pulao,3,2,2,5,3
+08-05-2026,Friday,Lunch,Kadhi Chawal,5,4,2,4,4
+09-05-2026,Saturday,Dinner,Chole,3,5,3,3,4
+10-05-2026,Sunday,Breakfast,Upma,3,2,3,2,2
+11-05-2026,Monday,Breakfast,Chole Bhature,2,3,2,4,3
+12-05-2026,Tuesday,Dinner,Jeera Rice,4,2,2,5,3
+13-05-2026,Wednesday,Dinner,Paneer,5,4,4,4,4
+14-05-2026,Thursday,Breakfast,Aloo Paratha,4,2,3,5,4
+15-05-2026,Friday,Breakfast,Upma,5,3,5,2,4
+16-05-2026,Saturday,Lunch,Rajma Rice,2,5,3,4,4
+17-05-2026,Sunday,Lunch,Dal Rice,3,4,4,4,4
+18-05-2026,Monday,Dinner,Dal Makhani,3,5,4,3,4
+19-05-2026,Tuesday,Lunch,Rajma Rice,4,2,2,5,3
+20-05-2026,Wednesday,Lunch,Kadhi Chawal,4,3,5,2,4
+21-05-2026,Thursday,Breakfast,Upma,3,3,5,2,3
+22-05-2026,Friday,Dinner,Chole,2,3,4,4,3
+23-05-2026,Saturday,Breakfast,Upma,2,3,2,2,2
+24-05-2026,Sunday,Lunch,Mix Veg,5,5,3,2,4
+25-05-2026,Monday,Breakfast,Aloo Paratha,2,4,4,4,4
+26-05-2026,Tuesday,Dinner,Matar Paneer,4,4,3,4,4
+27-05-2026,Wednesday,Breakfast,Poha,3,2,5,4,4
+28-05-2026,Thursday,Dinner,Chole,5,5,4,2,4
+29-05-2026,Friday,Dinner,Chole,2,3,2,2,2
+30-05-2026,Saturday,Dinner,Dal Makhani,2,4,4,4,4
+31-05-2026,Sunday,Lunch,Dal Rice,3,5,3,5,4
+01-06-2026,Monday,Breakfast,Upma,4,3,3,4,4
+02-06-2026,Tuesday,Dinner,Chole,5,3,2,3,3
+03-06-2026,Wednesday,Lunch,Rajma Rice,2,3,5,2,3
+04-06-2026,Thursday,Lunch,Shahi Paneer,2,2,2,5,3
+05-06-2026,Friday,Breakfast,Upma,3,5,2,5,4
+06-06-2026,Saturday,Lunch,Dal Rice,5,2,3,2,3
+07-06-2026,Sunday,Breakfast,Sandwich,2,2,2,4,2
+08-06-2026,Monday,Dinner,Jeera Rice,4,3,3,2,3
+09-06-2026,Tuesday,Lunch,Mix Veg,2,4,4,5,4
+10-06-2026,Wednesday,Breakfast,Poha,5,4,3,5,4
+11-06-2026,Thursday,Breakfast,Poha,5,2,2,4,3
+12-06-2026,Friday,Breakfast,Idli,5,3,3,2,3
+13-06-2026,Saturday,Lunch,Paneer Butter Masala,3,2,3,5,3
+14-06-2026,Sunday,Dinner,Roti Sabzi,2,2,4,4,3
+15-06-2026,Monday,Lunch,Chole Rice,5,3,2,2,3
+16-06-2026,Tuesday,Dinner,Paneer,3,5,3,3,4
+17-06-2026,Wednesday,Breakfast,Chole Bhature,2,2,4,3,3
+18-06-2026,Thursday,Breakfast,Upma,4,3,3,5,4
+19-06-2026,Friday,Dinner,Jeera Rice,4,5,4,5,4
+20-06-2026,Saturday,Breakfast,Upma,3,5,4,4,4
+21-06-2026,Sunday,Breakfast,Bread Omelette,4,2,4,5,4
+22-06-2026,Monday,Lunch,Dal Rice,2,4,3,4,3
+23-06-2026,Tuesday,Lunch,Mix Veg,4,2,5,4,4
+24-06-2026,Wednesday,Dinner,Veg Pulao,3,4,3,2,3
+25-06-2026,Thursday,Dinner,Chole,2,4,4,3,3
+26-06-2026,Friday,Lunch,Dal Rice,3,3,2,5,3
+27-06-2026,Saturday,Dinner,Aloo Gobhi,5,3,2,3,3
+28-06-2026,Sunday,Lunch,Dal Rice,5,4,2,5,4
+29-06-2026,Monday,Breakfast,Poori Sabzi,4,5,2,4,4
+01-01-2026,Thursday,Breakfast,Chole Bhature,5,2,4,5,4
+02-01-2026,Friday,Dinner,Dal Makhani,5,2,5,2,4
+03-01-2026,Saturday,Breakfast,Idli,4,2,5,5,4
+04-01-2026,Sunday,Breakfast,Poha,4,3,3,2,3
+05-01-2026,Monday,Dinner,Jeera Rice,2,2,5,2,3
+06-01-2026,Tuesday,Dinner,Chole,2,2,5,2,3
+07-01-2026,Wednesday,Lunch,Rajma Rice,5,2,2,4,3
+08-01-2026,Thursday,Breakfast,Idli,5,2,3,5,4
+09-01-2026,Friday,Breakfast,Idli,5,3,4,5,4
+10-01-2026,Saturday,Dinner,Veg Pulao,3,3,4,4,4
+11-01-2026,Sunday,Dinner,Roti Sabzi,2,4,3,2,3
+12-01-2026,Monday,Lunch,Rajma Rice,3,5,3,3,4
+13-01-2026,Tuesday,Breakfast,Sandwich,3,2,4,4,3
+14-01-2026,Wednesday,Dinner,Paneer,2,2,3,5,3
+15-01-2026,Thursday,Lunch,Veg Biryani,4,5,4,4,4
+16-01-2026,Friday,Breakfast,Aloo Paratha,3,5,5,4,4
+17-01-2026,Saturday,Dinner,Veg Pulao,4,3,4,5,4
+18-01-2026,Sunday,Breakfast,Idli,5,3,2,4,4
+19-01-2026,Monday,Lunch,Veg Biryani,3,4,2,2,3
+20-01-2026,Tuesday,Lunch,Shahi Paneer,5,5,5,3,4
+21-01-2026,Wednesday,Dinner,Dal Makhani,3,4,4,5,4
+22-01-2026,Thursday,Breakfast,Poha,3,5,3,4,4
+23-01-2026,Friday,Lunch,Rajma Rice,4,4,3,3,4
+24-01-2026,Saturday,Breakfast,Chole Bhature,2,2,2,5,3
+25-01-2026,Sunday,Lunch,Rajma Rice,2,4,2,5,3
+26-01-2026,Monday,Breakfast,Sandwich,5,3,2,5,4
+27-01-2026,Tuesday,Dinner,Roti Sabzi,3,3,2,3,3
+28-01-2026,Wednesday,Dinner,Matar Paneer,2,4,2,3,3
+29-01-2026,Thursday,Breakfast,Chole Bhature,2,2,4,3,3
+30-01-2026,Friday,Breakfast,Bread Omelette,2,4,5,3,4
+31-01-2026,Saturday,Lunch,Chole Rice,3,4,3,4,4
+01-02-2026,Sunday,Dinner,Matar Paneer,4,5,3,2,4
+02-02-2026,Monday,Breakfast,Poha,2,3,4,2,3
+03-02-2026,Tuesday,Breakfast,Chole Bhature,3,5,4,4,4
+04-02-2026,Wednesday,Lunch,Mix Veg,2,4,5,4,4
+05-02-2026,Thursday,Breakfast,Poha,2,3,4,4,3
+06-02-2026,Friday,Lunch,Paneer Butter Masala,4,5,3,5,4
+07-02-2026,Saturday,Dinner,Chole,4,3,4,2,3
+08-02-2026,Sunday,Dinner,Jeera Rice,2,5,3,3,3
+09-02-2026,Monday,Breakfast,Aloo Paratha,5,5,5,4,5
+10-02-2026,Tuesday,Dinner,Chole,4,4,5,5,4
+11-02-2026,Wednesday,Breakfast,Bread Omelette,3,3,4,5,4
+12-02-2026,Thursday,Lunch,Shahi Paneer,3,3,5,4,4
+13-02-2026,Friday,Lunch,Chole Rice,3,5,4,2,4
+14-02-2026,Saturday,Breakfast,Idli,4,4,4,4,4
+15-02-2026,Sunday,Breakfast,Bread Omelette,2,2,5,4,3
+16-02-2026,Monday,Dinner,Dal Makhani,5,3,3,3,4
+17-02-2026,Tuesday,Breakfast,Poha,5,4,5,5,5
+18-02-2026,Wednesday,Dinner,Paneer,3,5,3,3,4
+19-02-2026,Thursday,Lunch,Shahi Paneer,4,3,4,2,3
+20-02-2026,Friday,Lunch,Kadhi Chawal,3,2,5,4,4
+21-02-2026,Saturday,Breakfast,Poori Sabzi,3,4,2,5,4
+22-02-2026,Sunday,Breakfast,Bread Omelette,3,2,2,2,2
+23-02-2026,Monday,Dinner,Veg Pulao,4,5,4,2,4
+24-02-2026,Tuesday,Dinner,Jeera Rice,2,5,2,3,3
+25-02-2026,Wednesday,Dinner,Roti Sabzi,5,4,3,2,4
+26-02-2026,Thursday,Dinner,Veg Pulao,3,4,4,4,4
+27-02-2026,Friday,Breakfast,Aloo Paratha,5,2,3,5,4
+28-02-2026,Saturday,Breakfast,Chole Bhature,3,3,5,3,4
+01-03-2026,Sunday,Breakfast,Upma,5,2,3,4,4
+02-03-2026,Monday,Lunch,Paneer Butter Masala,5,3,2,5,4
+03-03-2026,Tuesday,Breakfast,Bread Omelette,4,3,4,3,4
+04-03-2026,Wednesday,Dinner,Veg Pulao,3,4,5,5,4
+05-03-2026,Thursday,Lunch,Paneer Butter Masala,5,3,2,2,3
+06-03-2026,Friday,Lunch,Dal Rice,2,2,4,4,3
+07-03-2026,Saturday,Lunch,Dal Rice,5,3,5,4,4
+08-03-2026,Sunday,Dinner,Matar Paneer,2,5,5,4,4
+09-03-2026,Monday,Dinner,Chole,2,4,5,5,4
+10-03-2026,Tuesday,Dinner,Paneer,3,3,2,4,3
+11-03-2026,Wednesday,Dinner,Aloo Gobhi,4,2,3,5,4
+12-03-2026,Thursday,Lunch,Mix Veg,4,5,3,5,4
+13-03-2026,Friday,Dinner,Veg Pulao,2,4,4,5,4
+14-03-2026,Saturday,Breakfast,Idli,3,5,2,3,3
+15-03-2026,Sunday,Breakfast,Sandwich,4,3,4,5,4
+16-03-2026,Monday,Dinner,Veg Pulao,2,3,3,5,3
+17-03-2026,Tuesday,Dinner,Dal Makhani,5,4,2,4,4
+18-03-2026,Wednesday,Dinner,Roti Sabzi,5,3,5,5,4
+19-03-2026,Thursday,Breakfast,Upma,3,4,5,2,4
+20-03-2026,Friday,Dinner,Matar Paneer,4,4,4,2,4
+21-03-2026,Saturday,Breakfast,Aloo Paratha,5,5,2,4,4
+22-03-2026,Sunday,Breakfast,Chole Bhature,2,4,5,4,4
+23-03-2026,Monday,Dinner,Veg Pulao,4,2,4,3,3
+24-03-2026,Tuesday,Breakfast,Aloo Paratha,3,4,2,2,3
+25-03-2026,Wednesday,Breakfast,Aloo Paratha,2,3,3,4,3
+26-03-2026,Thursday,Dinner,Roti Sabzi,3,2,4,3,3
+27-03-2026,Friday,Breakfast,Aloo Paratha,4,5,4,2,4
+28-03-2026,Saturday,Dinner,Chole,2,3,2,5,3
+29-03-2026,Sunday,Breakfast,Poori Sabzi,5,2,2,3,3
+30-03-2026,Monday,Breakfast,Sandwich,3,3,3,4,3
+31-03-2026,Tuesday,Dinner,Chole,4,3,5,3,4
+01-04-2026,Wednesday,Dinner,Dal Makhani,3,2,4,3,3
+02-04-2026,Thursday,Breakfast,Poori Sabzi,3,2,3,5,3
+03-04-2026,Friday,Lunch,Dal Rice,5,2,5,4,4
+04-04-2026,Saturday,Dinner,Paneer,5,4,4,2,4
+05-04-2026,Sunday,Lunch,Paneer Butter Masala,2,2,2,2,2
+06-04-2026,Monday,Breakfast,Poha,4,4,2,5,4
+07-04-2026,Tuesday,Dinner,Dal Makhani,3,3,4,4,4
+08-04-2026,Wednesday,Breakfast,Aloo Paratha,4,5,4,4,4
+09-04-2026,Thursday,Dinner,Chole,4,3,4,3,4
+10-04-2026,Friday,Dinner,Veg Pulao,3,5,2,2,3
+11-04-2026,Saturday,Lunch,Veg Biryani,5,2,2,2,3
+12-04-2026,Sunday,Lunch,Paneer Butter Masala,5,4,3,4,4
+13-04-2026,Monday,Breakfast,Sandwich,2,3,4,2,3
+14-04-2026,Tuesday,Dinner,Paneer,5,5,3,4,4
+15-04-2026,Wednesday,Breakfast,Sandwich,2,4,4,3,3
+16-04-2026,Thursday,Breakfast,Upma,3,4,5,3,4
+17-04-2026,Friday,Lunch,Dal Rice,2,5,3,2,3
+18-04-2026,Saturday,Dinner,Aloo Gobhi,3,3,5,2,3
+19-04-2026,Sunday,Lunch,Mix Veg,3,2,2,3,2
+20-04-2026,Monday,Dinner,Chole,4,2,5,4,4
+21-04-2026,Tuesday,Dinner,Paneer,5,5,4,4,4
+22-04-2026,Wednesday,Lunch,Rajma Rice,2,2,4,4,3
+23-04-2026,Thursday,Dinner,Dal Makhani,4,3,4,4,4
+24-04-2026,Friday,Lunch,Mix Veg,5,2,5,3,4
+25-04-2026,Saturday,Dinner,Chole,3,4,3,3,3
+26-04-2026,Sunday,Breakfast,Sandwich,3,3,4,2,3
+27-04-2026,Monday,Dinner,Jeera Rice,2,3,3,4,3
+28-04-2026,Tuesday,Breakfast,Bread Omelette,2,4,2,5,3
+29-04-2026,Wednesday,Dinner,Aloo Gobhi,2,2,2,4,2
+30-04-2026,Thursday,Dinner,Paneer,2,2,5,2,3
+01-05-2026,Friday,Breakfast,Sandwich,4,3,5,2,4
+02-05-2026,Saturday,Dinner,Roti Sabzi,5,2,5,4,4
+03-05-2026,Sunday,Breakfast,Aloo Paratha,5,4,4,2,4
+04-05-2026,Monday,Breakfast,Upma,5,3,4,2,4
+05-05-2026,Tuesday,Dinner,Paneer,3,3,3,2,3
+06-05-2026,Wednesday,Breakfast,Poori Sabzi,4,5,2,3,4
+07-05-2026,Thursday,Dinner,Roti Sabzi,5,4,4,3,4
+08-05-2026,Friday,Lunch,Veg Biryani,3,5,3,2,3
+09-05-2026,Saturday,Dinner,Dal Makhani,3,3,2,5,3
+10-05-2026,Sunday,Breakfast,Upma,3,2,3,2,2
+11-05-2026,Monday,Dinner,Aloo Gobhi,4,2,5,3,4
+12-05-2026,Tuesday,Breakfast,Aloo Paratha,4,4,2,2,3
+13-05-2026,Wednesday,Breakfast,Poori Sabzi,3,5,4,3,4
+14-05-2026,Thursday,Lunch,Chole Rice,3,3,3,5,4
+15-05-2026,Friday,Dinner,Matar Paneer,3,5,2,2,3
+16-05-2026,Saturday,Breakfast,Poori Sabzi,5,4,2,3,4
+17-05-2026,Sunday,Breakfast,Upma,5,5,4,5,5
+18-05-2026,Monday,Breakfast,Poori Sabzi,2,2,2,2,2
+19-05-2026,Tuesday,Breakfast,Poori Sabzi,3,4,3,4,4
+20-05-2026,Wednesday,Dinner,Veg Pulao,3,2,2,5,3
